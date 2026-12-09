@@ -1,0 +1,3 @@
+# packaged extension and screenshots: no symbols
+*.vsix
+*.png

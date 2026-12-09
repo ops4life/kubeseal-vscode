@@ -72,3 +72,5 @@ Makefile text
 .gitignore export-ignore
 .github export-ignore
 .vscode export-ignore
+
+graphify-out/** merge=graphify-regen
