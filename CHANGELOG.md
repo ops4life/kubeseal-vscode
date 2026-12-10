@@ -1,3 +1,10 @@
+## [3.11.11](https://github.com/ops4life/kubeseal-vscode/compare/v3.11.10...v3.11.11) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** override cross-spawn >=7.1.0 and minimatch >=11.0.10 ([02a4601](https://github.com/ops4life/kubeseal-vscode/commit/02a46012178b104f3281b1f204bab8146613c8ec))
+
 ## [3.11.10](https://github.com/ops4life/kubeseal-vscode/compare/v3.11.9...v3.11.10) (2026-11-12)
 
 
